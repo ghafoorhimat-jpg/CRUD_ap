@@ -16,7 +16,7 @@ const db = mysql.createConnection({
 })
 
 app.get("/", (req,res)=>{
-    sql= "SELECT * FROM students";
+   const sql= "SELECT * FROM students";
 
     db.query(sql, (err, result)=>{
         if(err) return res.json({message:"Error insade server"})
